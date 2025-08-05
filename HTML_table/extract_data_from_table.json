@@ -1,0 +1,23 @@
+[
+    {
+        "ID": "101",
+        "Name": "Alice Johnson",
+        "Age": "14",
+        "Marks": "88",
+        "Address": "123 Main St"
+    },
+    {
+        "ID": "102",
+        "Name": "Bob Smith",
+        "Age": "15",
+        "Marks": "91",
+        "Address": "BBSR"
+    },
+    {
+        "ID": "103",
+        "Name": "Charlie Lee",
+        "Age": "13",
+        "Marks": "79",
+        "Address": "BBSR"
+    }
+]
